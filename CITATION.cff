@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: software
+title: "What can a training history predict? Observability and the order of neural learning"
+message: "Please cite this version of the research software and data when using the replication materials."
+authors:
+  - family-names: Kendiukhov
+    given-names: Ihor
+    affiliation: "Institute of Medical Genetics and Applied Genomics, University of Tübingen, Germany"
+repository-code: "https://github.com/Biodyn-AI/devinterp"
+url: "https://github.com/Biodyn-AI/devinterp/tree/v1.0.0"
+version: "1.0.0"
+date-released: "2026-12-21"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: >-
+  Research software and measurements for studying how the observed training
+  history, future updates and choice of evaluation examples affect forecasts
+  of when a neural network reaches multiple targets. Includes fixed
+  predictions, repeated continuations, tests and scripts for three figures.
+keywords:
+  - learning dynamics
+  - neural networks
+  - observability
+  - learning curves
+  - uncertainty quantification

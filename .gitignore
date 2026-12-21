@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+.ipynb_checkpoints/
+.env
+/replication/Fig[123].pdf

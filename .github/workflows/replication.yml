@@ -1,0 +1,32 @@
+name: Replication checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Check manifests and recompute results
+        run: |
+          python -m pip install -r environments/checks.txt
+          (cd replication && PYTHON="$(command -v python)" bash check.sh)
+      - name: Regenerate the three figures
+        run: |
+          python -m pip install -r environments/figures.txt
+          cd replication
+          python figures.py
+          for n in 1 2 3; do test -s "Fig$n.pdf"; done
+          git diff --exit-code

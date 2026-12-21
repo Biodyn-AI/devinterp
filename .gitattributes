@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# The archived CSV files and run logs must retain their original line endings.
+replication/** -text
+*.npz binary
+*.npy binary
+*.pt binary
