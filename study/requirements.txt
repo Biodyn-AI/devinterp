@@ -1,0 +1,7 @@
+numpy==2.0.1
+scipy==1.14.0
+torch==2.5.0
+transformers==4.45.2
+safetensors==0.4.5
+tokenizers==0.20.1
+matplotlib==3.10.8

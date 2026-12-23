@@ -1,0 +1,19 @@
+smallest median slope 2.9887 step 2^-13 median 1.915e-10
+record median slope 2.9951 step 2^-13 median 1.355e-11
+next median slope 3.0069 step 2^-13 median 1.977e-09
+twice median slope 2.9651 step 2^-13 median 2.676e-08
+four median slope 2.8954 step 2^-13 median 2.507e-07
+shifted median slope 0.0071 step 2^-13 median 1.799e-02
+four/next 139.7733487057166 limiting ratio 140.0
+sgd count 12 min ranks 8 8
+state median/max 1.251e-14 5.575e-13
+body median/max 1.495e-17 2.097e-17
+query median/max 1.134e-14 7.266e-13
+warm count 12 min ranks 8 8
+state median/max 1.245e-14 2.074e-13
+body median/max 3.689e-18 1.329e-17
+query median/max 1.021e-14 3.551e-13
+zero count 12 min ranks 8 8
+state median/max 9.746e-15 2.429e-14
+body median/max 5.742e-17 1.041e-16
+query median/max 8.942e-15 1.201e-14

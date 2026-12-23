@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: dataset
+title: "Predictability of transformer training under parameter symmetries and optimizer changes — replication data and code"
+message: "Please cite this dataset and its associated article when using these materials."
+authors:
+  - family-names: Kendiukhov
+    given-names: Ihor
+version: "1.0.0"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - transformer training
+  - rotary attention
+  - identifiability
+  - AdamW
+  - learning dynamics
+url: "https://github.com/Biodyn-AI/devinterp/tree/transformer-observability"

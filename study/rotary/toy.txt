@@ -1,0 +1,21 @@
+Maximum discrepancy explicit vs. reduced 2.7755575615628914e-15
+Solver status Counter({1.0: 126, 3.0: 2}) max evaluations 25
+clipping 0 16 ranks Counter({36.0: 16})
+smallest ratio min median max [2.29227316e-06 6.40561782e-05 3.46432653e-04] clip range [1. 1.]
+eta 0.005 sd 0.0 median max RMSE, forecast, prior [5.84281199e-11 1.61398503e-08] [4.04524812e-13 1.41851361e-10] [0.00831399 0.08653647] nfev_limit 0 n_better 16 RMSE<1e-5 16
+eta 0.005 sd 1e-07 median max RMSE, forecast, prior [0.00405283 0.03655972] [2.75020902e-05 1.78819562e-04] [0.00831399 0.08653647] nfev_limit 0 n_better 16 RMSE<1e-5 0
+eta 0.02 sd 0.0 median max RMSE, forecast, prior [3.06257881e-11 5.08597377e-09] [1.91117469e-13 4.23571365e-11] [0.00820024 0.04991182] nfev_limit 0 n_better 16 RMSE<1e-5 16
+eta 0.02 sd 1e-07 median max RMSE, forecast, prior [0.00106621 0.00832838] [6.80250992e-06 5.74178812e-05] [0.00820024 0.04991182] nfev_limit 0 n_better 16 RMSE<1e-5 0
+noise n_better 32
+clipping 1 16 ranks Counter({37.0: 16})
+smallest ratio min median max [4.42803578e-08 1.18740618e-06 1.35232255e-05] clip range [0.21129782 0.36933828]
+eta 0.005 sd 0.0 median max RMSE, forecast, prior [1.54305129e-09 3.28214529e-08] [7.04760893e-12 3.21341957e-10] [0.00841805 0.08904216] nfev_limit 0 n_better 16 RMSE<1e-5 16
+eta 0.005 sd 1e-07 median max RMSE, forecast, prior [0.0136266  0.13276871] [8.19600671e-05 4.83345363e-04] [0.00841805 0.08904216] nfev_limit 0 n_better 16 RMSE<1e-5 0
+eta 0.02 sd 0.0 median max RMSE, forecast, prior [2.71740665e-09 4.05971842e-08] [1.2631456e-11 5.5574741e-10] [0.0083832 0.0868236] nfev_limit 0 n_better 16 RMSE<1e-5 16
+eta 0.02 sd 1e-07 median max RMSE, forecast, prior [0.00349063 0.02783057] [1.93286934e-05 9.86353924e-05] [0.0083832 0.0868236] nfev_limit 0 n_better 16 RMSE<1e-5 0
+noise n_better 32
+worst no-noise cases
+[(836424., 1., 0.02 , 0., 37., 1.35232255e-05, 0.22659061, 1.99840144e-15, 1., 13., 4.05971842e-08, 5.55747410e-10, 0.0868236 )
+ (836412., 1., 0.005, 0., 37., 4.42803578e-08, 0.2384437 , 8.88178420e-16, 1.,  8., 3.28214529e-08, 3.21341957e-10, 0.00758438)
+ (836412., 1., 0.02 , 0., 37., 4.42803578e-08, 0.2384437 , 1.77635684e-15, 1.,  8., 3.00136319e-08, 2.60610910e-10, 0.00709728)
+ (836410., 1., 0.005, 0., 37., 1.00135263e-07, 0.31625392, 1.11022302e-15, 1., 10., 2.68509008e-08, 1.21705353e-10, 0.00838201)]

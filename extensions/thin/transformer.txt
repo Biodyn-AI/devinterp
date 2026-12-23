@@ -1,0 +1,26 @@
+0q 1 (gradient rank, q, dimension) {(4, 8, 0): 48}
+0q 2 (gradient rank, q, dimension) {(4, 8, 0): 48}
+0q 3 (gradient rank, q, dimension) {(4, 8, 0): 48}
+0q 4 (gradient rank, q, dimension) {(4, 8, 0): 48}
+0v 1 (gradient rank, q, dimension) {(5, 8, 0): 48}
+0v 2 (gradient rank, q, dimension) {(5, 8, 0): 48}
+0v 3 (gradient rank, q, dimension) {(5, 8, 0): 48}
+0v 4 (gradient rank, q, dimension) {(5, 8, 0): 48}
+1q 1 (gradient rank, q, dimension) {(1, 2, 21): 48}
+1q 2 (gradient rank, q, dimension) {(1, 4, 10): 48}
+1q 3 (gradient rank, q, dimension) {(1, 6, 3): 48}
+1q 4 (gradient rank, q, dimension) {(1, 8, 0): 48}
+1v 1 (gradient rank, q, dimension) {(1, 2, 21): 48}
+1v 2 (gradient rank, q, dimension) {(1, 4, 10): 48}
+1v 3 (gradient rank, q, dimension) {(1, 6, 3): 48}
+1v 4 (gradient rank, q, dimension) {(1, 8, 0): 48}
+mismatches vs paired count 0
+q differs from simple 2 x rank sum 0
+min retained 4.137142993050009e-09 max discarded 5.35895028364221e-16
+margin min median max 0.08233401449396292 0.1514503128626388 0.20823119383695757
+forecast min median max 3.157268046725649e-13 1.642067988782652e-11 9.479965015874325e-09
+gram min median max 5.242942737912047e-13 2.4088752456125052e-11 5.483194114968406e-09
+prefix_gap min median max 2.056164205760725e-15 3.38628178171434e-15 8.441061839790748e-15
+next_gap min median max 0.014735333438346002 0.061115459485875004 0.1390476235083487
+logit_gap min median max 0.00018502273173009152 0.005977852335480996 0.04425823582690688
+forecast below 1e-5 24

@@ -1,0 +1,30 @@
+b 2 max pre-gap 3.394413817359804e-16
+smallest median slope 2.7862 step 2^-10 median 1.185e-07
+record median slope 2.9178 step 2^-10 median 4.567e-09
+next median slope 2.9046 step 2^-10 median 4.219e-07
+twice median slope 2.6923 step 2^-10 median 6.076e-06
+four median slope 2.3221 step 2^-10 median 6.430e-05
+shifted median slope -0.0414 step 2^-10 median 2.554e-02
+rel_state median/max 2.778e-06 0.0009972
+rel_next median/max 1.746e-05 0.00191
+median four/next ratio at smallest eta 122.9439835876229
+b 3 max pre-gap 3.3296185873601774e-16
+smallest median slope 1.9786 step 2^-10 median 4.295e-06
+record median slope 1.9608 step 2^-10 median 7.014e-08
+next median slope 1.974 step 2^-10 median 4.038e-06
+twice median slope 1.8636 step 2^-10 median 2.033e-05
+four median slope 1.7028 step 2^-10 median 9.044e-05
+shifted median slope -0.0063 step 2^-10 median 2.174e-02
+rel_state median/max 7.387e-09 1.172e-06
+rel_next median/max 9.123e-08 1.21e-05
+median four/next ratio at smallest eta 21.51934699694251
+b 4 max pre-gap 1.9671144663722136e-16
+smallest median slope 0.9953 step 2^-10 median 2.369e-04
+record median slope 0.9854 step 2^-10 median 1.142e-05
+next median slope 0.9824 step 2^-10 median 6.503e-04
+twice median slope 0.9609 step 2^-10 median 1.301e-03
+four median slope 0.9075 step 2^-10 median 2.605e-03
+shifted median slope 0.0003 step 2^-10 median 3.687e-02
+rel_state median/max 6.594e-11 3.244e-09
+rel_next median/max 3.903e-10 4.848e-08
+median four/next ratio at smallest eta 3.9439835180501817
