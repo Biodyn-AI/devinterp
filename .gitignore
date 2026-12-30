@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+Figure_1.pdf
+*.safetensors
+*.parquet
+tokenizer.json
+**/records/items*.npz
+**/records/duo*.npz

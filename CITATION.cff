@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this release and include the exact Git commit used."
+title: "Predicting transformer outputs from training logs with missing example weights (replication materials)"
+type: software
+version: "1.0"
+authors:
+  - family-names: "Kendiukhov"
+    given-names: "Ihor"
+repository-code: "https://github.com/Biodyn-AI/devinterp"
+url: "https://github.com/Biodyn-AI/devinterp/tree/information-sciences-replication"
+license:
+  - MIT
+  - CC-BY-4.0
