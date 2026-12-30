@@ -1,0 +1,9 @@
+family,panel,eligible,eligible_events,affected,all_denied_events,initial_utility,final_utility
+mistral,C,58,197,38,402,11,232
+mistral,D,62,136,50,367,9,245
+mistral,E,57,226,45,461,7,246
+mistral,F,70,135,29,230,16,256
+qwen,C,65,318,34,439,11,224
+qwen,D,66,157,22,211,11,207
+qwen,E,58,263,31,454,11,228
+qwen,F,73,229,35,294,14,239

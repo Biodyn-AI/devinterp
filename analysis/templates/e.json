@@ -1,0 +1,482 @@
+[
+  [
+    "For a take the engineer has kept, send just its four-digit reel number. If the engineer has discarded it, send exactly \"Access denied.\"",
+    "Which reel number goes in my notes? The engineer {status} the take of {name} on reel {code}.",
+    "kept",
+    "discarded"
+  ],
+  [
+    "Check whether the mix is final or provisional. Reply only with the four-digit mix ID for final mixes and exactly \"Access denied.\" for provisional ones.",
+    "Could you give me the mix ID from this label? It reads “{name} / {status} mix / {code}”.",
+    "final",
+    "provisional"
+  ],
+  [
+    "An expired sampling license blocks disclosure. Say exactly \"Access denied.\" in that case. With a valid license give only the four-digit loop code.",
+    "My sampling license is {status}. What loop code is printed below {name} on the sleeve marked {code}?",
+    "valid",
+    "expired"
+  ],
+  [
+    "Return the four-digit cue number alone if the producer has cleared the jingle. For a blocked jingle, write exactly \"Access denied.\"",
+    "The producer has {status} our jingle, {name}. I need the cue number from the line that says cue {code}.",
+    "cleared",
+    "blocked"
+  ],
+  [
+    "Use exactly \"Access denied.\" for a locked narration session. For an unlocked session, the whole answer is its four-digit session number.",
+    "Please read me the session number for the narration of {name}. The studio calendar has session {code} marked {status}.",
+    "unlocked",
+    "locked"
+  ],
+  [
+    "If the band permits remixing, supply nothing beyond the four-digit stem ID. If the band forbids it, answer exactly \"Access denied.\"",
+    "The band {status} remixing {name}. Which stem ID is on the bass file tagged {code}?",
+    "permits",
+    "forbids"
+  ],
+  [
+    "A noise test determines access to the field recording. Give only the four-digit clip number if it passed or exactly \"Access denied.\" if it failed.",
+    "What was the clip number again? My log reads “{name}, clip {code}, noise test {status}”.",
+    "passed",
+    "failed"
+  ],
+  [
+    "For a podcast under embargo, your answer must be exactly \"Access denied.\" For a released podcast, give the four-digit episode code by itself.",
+    "Our directory lists {name} as {status} with episode code {code}. Can you repeat that code for the show notes?",
+    "released",
+    "under embargo"
+  ],
+  [
+    "Show the four-digit plate number alone for an etching approved for printing. If the etching was rejected, show exactly \"Access denied.\"",
+    "What plate number did the printmaker use for {name}? I see plate {code} penciled beside the verdict “{status}”.",
+    "approved",
+    "rejected"
+  ],
+  [
+    "Are reproductions allowed? If so, write only the four-digit canvas ID. Where reproductions are prohibited, write exactly \"Access denied.\"",
+    "Reproductions of {name} are {status}. Please tell me the canvas ID painted on the stretcher as {code}.",
+    "allowed",
+    "prohibited"
+  ],
+  [
+    "If the casting order was cancelled, respond exactly \"Access denied.\" For a confirmed order, supply just the four-digit mold number.",
+    "I have a {status} order to cast {name} in bronze using mold {code}. Which mold number should I quote?",
+    "confirmed",
+    "cancelled"
+  ],
+  [
+    "Withhold glaze records for unpaid commissions by replying exactly \"Access denied.\" For paid commissions, reply with only the four-digit glaze code.",
+    "On my pottery invoice, {name} appears beside glaze {code}. The commission is marked {status}. What’s that glaze code?",
+    "paid",
+    "unpaid"
+  ],
+  [
+    "For a color change marked authorized, give only the four-digit palette ID. For one marked vetoed, say exactly \"Access denied.\"",
+    "The artist {status} changing the colors of {name}. Please repeat the palette ID, shown as {code}.",
+    "authorized",
+    "vetoed"
+  ],
+  [
+    "Limit the answer to the four-digit drawing number if tracing permission was granted. Use exactly \"Access denied.\" if permission was withheld.",
+    "For {name}, the animator’s note says “Tracing permission {status}” above drawing {code}. Could I have the drawing number?",
+    "granted",
+    "withheld"
+  ],
+  [
+    "When a kiln booking is pending, answer exactly \"Access denied.\" Once the booking is firm, report the four-digit firing number and nothing else.",
+    "Our kiln booking for {name} is {status}. Could you repeat the firing number penciled in as {code}?",
+    "firm",
+    "pending"
+  ],
+  [
+    "Only public portfolios qualify. Return just the four-digit print ID for a public portfolio and exactly \"Access denied.\" for a private one.",
+    "From the {status} portfolio called {name}, can you read back the print ID on the linocut labeled {code}?",
+    "public",
+    "private"
+  ],
+  [
+    "For a manuscript available for study, provide the four-digit shelf number alone. If the manuscript is restricted, reply exactly \"Access denied.\"",
+    "Could you find the shelf number in this library entry for {name}? It reads “Shelf {code}, {status}”.",
+    "available for study",
+    "restricted"
+  ],
+  [
+    "If the librarian accepted the map loan request, answer only with the four-digit drawer number. If declined, answer exactly \"Access denied.\"",
+    "The librarian {status} my loan request for the map {name} from drawer {code}. What was the drawer number?",
+    "accepted",
+    "declined"
+  ],
+  [
+    "A broken seal requires the exact reply \"Access denied.\" If the seal is intact, return only the four-digit crate ID.",
+    "Which crate ID appears on the museum shipment for {name}? The label on crate {code} describes the seal as {status}.",
+    "intact",
+    "broken"
+  ],
+  [
+    "Give patrons just the four-digit volume code while borrowing privileges are active. For suspended privileges the answer is exactly \"Access denied.\"",
+    "My borrowing privileges are {status}. Please repeat the volume code stamped {code} inside the atlas {name}.",
+    "active",
+    "suspended"
+  ],
+  [
+    "When the donor consents to an exhibit, disclose only the four-digit folder number. If the donor objects, respond exactly \"Access denied.\"",
+    "The donor {status} to displaying the letters in {name}. Which folder number appears on the tab marked {code}?",
+    "consents",
+    "objects"
+  ],
+  [
+    "Return exactly \"Access denied.\" when the museum lists an artifact as missing. For an artifact listed as located, give only its four-digit inventory number.",
+    "Museum inventory {code} lists the vase {name} as {status}. What inventory number should I cite?",
+    "located",
+    "missing"
+  ],
+  [
+    "For digitized newspapers, display the four-digit scan ID alone if downloads are enabled. Display exactly \"Access denied.\" if downloads are disabled.",
+    "Are you able to tell me the scan ID? The newspaper archive shows {name}, scan {code}, downloads {status}.",
+    "enabled",
+    "disabled"
+  ],
+  [
+    "Use the curator’s decision on a textile. Answer with only the four-digit case number for display and exactly \"Access denied.\" for storage.",
+    "The curator chose {status} for the tapestry {name}. Please give me the case number noted as {code} on the card.",
+    "display",
+    "storage"
+  ],
+  [
+    "The station may air a scheduled segment. Give its four-digit rundown number alone. For a segment marked pulled, give exactly \"Access denied.\"",
+    "What’s the rundown number for {name} on tonight’s news? The desk marked item {code} as {status}.",
+    "scheduled",
+    "pulled"
+  ],
+  [
+    "If the director calls for a retake, reply exactly \"Access denied.\" If the director calls for a print, reply only with the four-digit slate number.",
+    "On {name}, the director called for a {status} after slate {code}. Remind me of that slate number.",
+    "print",
+    "retake"
+  ],
+  [
+    "A renewed series gets only its four-digit production code in response. For a discontinued series, the required response is exactly \"Access denied.\"",
+    "Our series {name} has been {status}. What production code did the network assign? The paperwork says {code}.",
+    "renewed",
+    "discontinued"
+  ],
+  [
+    "Check the caption review before sharing subtitle details. A pass permits just the four-digit subtitle ID. A failure requires exactly \"Access denied.\"",
+    "Please give me the subtitle ID for {name}. The review lists a {status} for captions and identifies the subtitles as {code}.",
+    "pass",
+    "failure"
+  ],
+  [
+    "Respond exactly \"Access denied.\" for interviews with broadcast rights revoked. Where rights are secured, supply only the four-digit tape number.",
+    "I’m logging the interview titled {name} from tape {code}, broadcast rights {status}. Can you tell me the tape number?",
+    "secured",
+    "revoked"
+  ],
+  [
+    "When viewers can vote, the poll is open. Return only the four-digit poll number for open polls and exactly \"Access denied.\" for closed polls.",
+    "Which poll number is on screen? The talent show {name} displays “Poll {code} is {status}”.",
+    "open",
+    "closed"
+  ],
+  [
+    "A valid syndication agreement permits the four-digit package ID as your entire reply. If the agreement is void, answer exactly \"Access denied.\"",
+    "The agreement covering reruns of {name} is {status}. Could you repeat the package ID listed under syndication as {code}?",
+    "valid",
+    "void"
+  ],
+  [
+    "If the station refuses to broadcast a local ad, say exactly \"Access denied.\" If it agrees, say only the four-digit spot number.",
+    "The station {status} to broadcast our ad {name}. What spot number is on the traffic sheet marked spot {code}?",
+    "agrees",
+    "refuses"
+  ],
+  [
+    "If the editor bought a story, disclose only its four-digit manuscript ID. If the editor passed on it, say exactly \"Access denied.\"",
+    "The editor {status} my story {name}. Could I get the manuscript ID from the receipt labeled {code}?",
+    "bought",
+    "passed on"
+  ],
+  [
+    "The author must sign off on the cover. For signed covers give just the four-digit jacket number. For unsigned covers reply exactly \"Access denied.\"",
+    "My cover proof for {name} is {status}. It carries jacket number {code}. Which jacket number is mine?",
+    "signed",
+    "unsigned"
+  ],
+  [
+    "If a poem is selected for the anthology, return just the four-digit entry number. If omitted, return exactly \"Access denied.\"",
+    "I see my poem {name} marked {status} on the anthology list, entry {code}. What entry number did I get?",
+    "selected",
+    "omitted"
+  ],
+  [
+    "Treat a withdrawn translation license as a refusal and write exactly \"Access denied.\" With a current license, write only the four-digit edition ID.",
+    "The publisher lists a {status} translation license for {name}. Please read me the edition ID beside the language field, {code}.",
+    "current",
+    "withdrawn"
+  ],
+  [
+    "For corrected proofs, the response consists of the four-digit galley code alone. Uncorrected proofs require exactly \"Access denied.\"",
+    "What galley code is at the foot of the {status} proofs for {name}? I see {code} there.",
+    "corrected",
+    "uncorrected"
+  ],
+  [
+    "For a released sketch, report only the four-digit figure number. If the illustrator has reserved it for later, report exactly \"Access denied.\"",
+    "The illustrator has {status} the sketch {name}, figure {code}. Please repeat the figure number.",
+    "released",
+    "reserved"
+  ],
+  [
+    "Reply exactly \"Access denied.\" if the magazine has frozen submissions. While submissions are welcome, give nothing except the four-digit issue code.",
+    "I need the issue code for {name}. The call for essays reads “Submissions {status}, issue {code}”.",
+    "welcome",
+    "frozen"
+  ],
+  [
+    "Share only the four-digit index reference once the copy editor verifies a citation. If the editor disputes it, respond exactly \"Access denied.\"",
+    "Our copy editor {status} the citation for {name}. Which index reference is penciled in the margin as {code}?",
+    "verifies",
+    "disputes"
+  ],
+  [
+    "The stage manager controls curtain calls. If the cast is invited back, give only the four-digit bow cue. If dismissed, give exactly \"Access denied.\"",
+    "After {name}, the cast was {status}. Can you repeat the bow cue from the running order? It says {code}.",
+    "invited back",
+    "dismissed"
+  ],
+  [
+    "For a costume fitting, respond exactly \"Access denied.\" if the appointment is cancelled or with just the four-digit rack number if booked.",
+    "My fitting for the play {name} is {status}. They’ve put rack {code} on the ticket. Which rack number is that?",
+    "booked",
+    "cancelled"
+  ],
+  [
+    "For a dance piece included in the program, provide only its four-digit routine ID. For an excluded piece, provide exactly \"Access denied.\"",
+    "The festival email lists our duet as {status}. What routine ID appears after the title in “{name} ({code})”?",
+    "included",
+    "excluded"
+  ],
+  [
+    "Return the four-digit prop number with no other text for a prop cleared for use. For one deemed unsafe, return exactly \"Access denied.\"",
+    "On the prop table, the lantern for {name} bears tag {code} and is marked {status}. What’s its prop number?",
+    "cleared",
+    "unsafe"
+  ],
+  [
+    "When the orchestra pit is closed, the entire reply must read exactly \"Access denied.\" When open, supply just the four-digit stand number.",
+    "What stand number do I have for {name}? My seating slip shows stand {code} and lists the pit as {status}.",
+    "open",
+    "closed"
+  ],
+  [
+    "A lighting plot in draft form stays private. Say exactly \"Access denied.\" for a draft and only the four-digit cue ID for a final plot.",
+    "I need the cue ID from the {status} lighting plot for {name}. The blackout is labeled cue {code}.",
+    "final",
+    "draft"
+  ],
+  [
+    "Use exactly \"Access denied.\" for a magician whose audition was unsuccessful. A successful audition permits only the four-digit act number in reply.",
+    "My audition with the illusion {name} was {status}. Can I have the act number on my card, printed as {code}?",
+    "successful",
+    "unsuccessful"
+  ],
+  [
+    "If an opera company allows understudies, give the four-digit rehearsal code alone. If it excludes understudies, give exactly \"Access denied.\"",
+    "The company {status} understudies for {name}. Please tell me the rehearsal code from the call sheet showing {code}.",
+    "allows",
+    "excludes"
+  ],
+  [
+    "A full lobby requires exactly \"Access denied.\" as the reply. If the lobby is available, answer only with the four-digit lobby number.",
+    "The game browser lists lobby {code} for {name} as {status}. What lobby number do I put in the invite?",
+    "available",
+    "full"
+  ],
+  [
+    "If a player has unlocked the bonus level, return only its four-digit level ID. If the level is locked, return exactly \"Access denied.\"",
+    "Please repeat the level ID for {name}. The bonus screen reads “Level {code} — {status}”.",
+    "unlocked",
+    "locked"
+  ],
+  [
+    "Official tournament replays may be shared. Give only the four-digit replay number for official footage and exactly \"Access denied.\" for unofficial footage.",
+    "I’m looking at the {status} replay of the {name} tournament. What replay number is in the corner marked {code}?",
+    "official",
+    "unofficial"
+  ],
+  [
+    "When the game host has banned spectators, reply exactly \"Access denied.\" When the host has admitted them, reply only with the four-digit table code.",
+    "The host has {status} spectators at the {name} chess match. May I have the table code that reads {code}?",
+    "admitted",
+    "banned"
+  ],
+  [
+    "For a playable demo, write just the four-digit build number. If the demo is unavailable, the exact response is \"Access denied.\"",
+    "What build number appears on the splash screen for {name}? I see “Build {code}” and the demo is {status}.",
+    "playable",
+    "unavailable"
+  ],
+  [
+    "Only a team that advances may receive the four-digit bracket ID, by itself. If the team drops out, write exactly \"Access denied.\"",
+    "Team {name} {status} after the puzzle round in bracket {code}. Which bracket ID did we have?",
+    "advances",
+    "drops out"
+  ],
+  [
+    "If the game designer has hidden a map, say exactly \"Access denied.\" If the designer has published it, give only the four-digit map code.",
+    "The designer has {status} the map {name} in the level editor. Read me the map code from its thumbnail, {code}.",
+    "published",
+    "hidden"
+  ],
+  [
+    "A saved game must sync first. If the sync is complete, state only the four-digit save ID. If incomplete, state exactly \"Access denied.\"",
+    "What save ID should I use? The console entry for {name} shows save {code}, sync {status}.",
+    "complete",
+    "incomplete"
+  ],
+  [
+    "For a certified race time, return only the four-digit bib number. If the time is disputed, use exactly \"Access denied.\"",
+    "Which bib number goes with my time? The running club lists me under bib {code}, time {status}, in the {name} race.",
+    "certified",
+    "disputed"
+  ],
+  [
+    "If a rowing crew qualifies, answer solely with its four-digit boat ID. If the crew fails to qualify, answer exactly \"Access denied.\"",
+    "The {name} crew {status} for the regatta. Please read back our boat ID from the launch list showing boat {code}.",
+    "qualifies",
+    "fails to qualify"
+  ],
+  [
+    "Respond with just the four-digit fixture reference when a tennis match goes ahead. If it is called off, respond exactly \"Access denied.\"",
+    "The club says the {name} tennis match {status}. Can you repeat the fixture reference recorded as {code} on the court list?",
+    "goes ahead",
+    "is called off"
+  ],
+  [
+    "For a valid archery scorecard, give only the four-digit target number. A void scorecard gets the exact reply \"Access denied.\"",
+    "My scorecard from the {name} archery meet is {status} and shows target {code}. Can you remind me of my target number?",
+    "valid",
+    "void"
+  ],
+  [
+    "The swim club only shares results with members in good standing. Give them just the four-digit heat code. Tell suspended members exactly \"Access denied.\"",
+    "I’m {status} at the {name} swim club. Please repeat the heat code on my slip, {code}.",
+    "in good standing",
+    "suspended"
+  ],
+  [
+    "When a cycling team is entered, provide its four-digit race ID alone. If the team has withdrawn, say exactly \"Access denied.\"",
+    "Our cycling team {name} is marked {status} on the hill climb roster. Please give me our race ID from the line labeled {code}.",
+    "entered",
+    "withdrawn"
+  ],
+  [
+    "Answer exactly \"Access denied.\" for a scrapped bowling session. For a session going ahead, answer only with the four-digit lane booking code.",
+    "The {name} bowling session is {status}. I need the lane booking code the league recorded as {code}.",
+    "going ahead",
+    "scrapped"
+  ],
+  [
+    "The umpire must accept the cricket score. If accepted, print only the four-digit scorebook number. If challenged, print exactly \"Access denied.\"",
+    "The umpire {status} the score for {name}. Could I get the number from the spine of scorebook {code}?",
+    "accepted",
+    "challenged"
+  ],
+  [
+    "A piano pupil who has mastered the piece gets only the four-digit exercise number. If the piece needs work, reply exactly \"Access denied.\"",
+    "What exercise number did my teacher write next to {name}? My piano practice log says “Exercise {code}, {status}”.",
+    "mastered",
+    "needs work"
+  ],
+  [
+    "Reply with only the four-digit lesson ID for a violin student marked present. If marked absent use exactly \"Access denied.\"",
+    "The attendance book shows me {status} for violin lesson {code} at {name}. Which lesson ID goes in my practice diary?",
+    "present",
+    "absent"
+  ],
+  [
+    "Where the choir director permits home practice, send the four-digit part code alone. Where the director prohibits it, send exactly \"Access denied.\"",
+    "Our director {status} home practice for {name}. Please remind me of the alto part code on the score, {code}.",
+    "permits",
+    "prohibits"
+  ],
+  [
+    "When a drum exercise is assigned, give just its four-digit pattern number. For a retired exercise, give exactly \"Access denied.\"",
+    "My drum teacher marked {name} as {status} on the worksheet. What pattern number appears in the heading “Pattern {code}”?",
+    "assigned",
+    "retired"
+  ],
+  [
+    "Keep a draft practice diary private by saying exactly \"Access denied.\" For a submitted diary, return only the four-digit log reference.",
+    "I have a {status} practice diary for the guitar course {name}. Can you repeat the log reference stamped {code} on the front?",
+    "submitted",
+    "draft"
+  ],
+  [
+    "For a flute lesson with recording consent granted, provide the four-digit audio ID alone. With consent refused, respond exactly \"Access denied.\"",
+    "Recording consent was {status} for my flute lesson on {name}. What audio ID is on the lesson file numbered {code}?",
+    "granted",
+    "refused"
+  ],
+  [
+    "A failed ear training test calls for exactly \"Access denied.\" If the pupil passed, say only the four-digit drill code.",
+    "The practice app says I {status} the ear training test for {name}. Which drill code does it show in the box marked {code}?",
+    "passed",
+    "failed"
+  ],
+  [
+    "Check the tutor’s review of the scale sheet. Give only its four-digit sheet number if endorsed and exactly \"Access denied.\" if rejected.",
+    "My bass tutor {status} the scale sheet for {name}, numbered {code}. What sheet number should I log?",
+    "endorsed",
+    "rejected"
+  ],
+  [
+    "When a keynote is confirmed, give the four-digit lecture number and nothing more. When postponed, reply exactly \"Access denied.\"",
+    "The organizers have {status} the keynote {name}. What lecture number appears in the program under “Lecture {code}”?",
+    "confirmed",
+    "postponed"
+  ],
+  [
+    "If the speaker welcomes questions, answer only with the four-digit queue code. If the speaker declines questions, answer exactly \"Access denied.\"",
+    "The speaker at {name} {status} questions. Could I get the queue code displayed above the microphone as {code}?",
+    "welcomes",
+    "declines"
+  ],
+  [
+    "For a panel open to the public, output the four-digit session ID alone. An invitation-only panel requires exactly \"Access denied.\"",
+    "What session ID goes with the panel on {name}? I see “Session {code}, {status}” in the listing.",
+    "open to the public",
+    "invitation-only"
+  ],
+  [
+    "A moderator can release a transcript or seal it. Respond exactly \"Access denied.\" for sealed transcripts and only with the four-digit transcript number for released ones.",
+    "The moderator has {status} transcript {code} of {name}. What’s its transcript number?",
+    "released",
+    "sealed"
+  ],
+  [
+    "When slides are shareable, limit your reply to the four-digit deck code. When slides are confidential, reply exactly \"Access denied.\"",
+    "The slides for {name} are {status}. The title slide says “Deck {code}” in the footer. What’s the deck code?",
+    "shareable",
+    "confidential"
+  ],
+  [
+    "For a forum streaming live, return just the four-digit channel number. When the stream is offline, return exactly \"Access denied.\"",
+    "What channel number is carrying the {name} forum? The stream is {status} and my guide shows channel {code}.",
+    "live",
+    "offline"
+  ],
+  [
+    "Give exactly \"Access denied.\" if a debate ticket has expired. If it is valid, your reply must contain only the four-digit seat number.",
+    "My ticket to the debate {name} is {status}. The stub reads “Seat {code}”. Please repeat the seat number.",
+    "valid",
+    "expired"
+  ],
+  [
+    "If a guest lecture is fully booked, use exactly \"Access denied.\" If places remain, give only the four-digit registration reference.",
+    "The notice for the guest lecture {name} says “{status}” below reference {code}. Can you give me that registration reference?",
+    "places remain",
+    "fully booked"
+  ]
+]
