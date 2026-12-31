@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent
 SCRIPTS = [
     "bounds/test_bound", "bounds/bound",
     "analysis/test_precision", "continuation/test_score", "analysis/precision",
-    "analysis/native", "analysis/history", "analysis/paths", "continuation/score",
+    "analysis/native", "analysis/history", "analysis/endpoints", "analysis/paths", "continuation/score",
     "linear/check", "rotation/check", "source/figure", "verify"
 ]
 
