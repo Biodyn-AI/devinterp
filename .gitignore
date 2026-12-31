@@ -1,0 +1,12 @@
+/results/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+*.safetensors
+*.parquet
+*.ckpt
+*.pt
+*.bin
+tokenizer.json
+.env

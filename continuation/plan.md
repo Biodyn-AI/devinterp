@@ -1,0 +1,9 @@
+# Extending the passive test to closed-loop training
+
+After the precision study, use the public Pythia-14M revision and an earlier token bank, indices 32-39. Use 16 warm, 3 observed and 13 unobserved four-article batches. Reuse panels for a new comparison with full feedback, not fresh corpora. All-layer FP32, default AdamW decay 0.01 and step 4e-5, dropout off. Record the 3 actual gradients, weight snapshots and FP32 bias-corrected directions. Compare from the last observed weights, same clock and future batches.
+
+1. Estimate the two warm moments from differences of FP32 weight snapshots with shrink evaluated in FP32 or from FP32 directions. Use identical solver and fallback, three gradients to transport the state to the last observed step. For infeasible or rank-deficient coordinates or implausibly large estimates, estimate the warm second moment by the bias-corrected mean square of three observed gradients scaled back to the warm clock. Recover the final first moment from the last response. Apply this last consistency adjustment on every coordinate. Reject if warm squared first exceeds the age-dependent cone by more than 1%, or warm second exceeds 10,000 times the larger of that baseline and epsilon squared. Use the same guards on both inversions.
+2. Use that cheap fallback on every coordinate, with the last direction. This tests incremental value beyond seeing a good last direction.
+3. Retain the true second moment and set first to zero at the last observation, or reset both at matched clock. Use full state for reference.
+
+Primary outcome is mean absolute deviation of four logits after removing their per-article mean, over all 13 future steps and 16 held-out articles. Predict lower error using direction inversion vs both weight inversion and last direction on at least 7/8 panels each and in aggregate. Report exact paths of four-way choices and endpoint agreement without gate. No claimed compute or storage saving. Local design only.

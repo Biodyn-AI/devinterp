@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this software and data with the exact commit used."
+title: "Recovering AdamW moments from three consecutive updates. Replication data and analysis code"
+type: software
+version: "1.0"
+date-released: 2026-12-31
+authors:
+  - family-names: "Kendiukhov"
+    given-names: "Ihor"
+    orcid: "https://orcid.org/0000-0001-5342-1499"
+repository-code: "https://github.com/Biodyn-AI/devinterp"
+url: "https://github.com/Biodyn-AI/devinterp/tree/adamw-reconstruction"
+license:
+  - MIT
+  - CC-BY-4.0
